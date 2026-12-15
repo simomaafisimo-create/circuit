@@ -1,5 +1,5 @@
 /* Service worker : l'app entière est précachée, donc jouable hors ligne. */
-const VERSION = "20261215061434";
+const VERSION = "20261215061451";
 const CACHE = 'circuit-' + VERSION;
 
 const ASSETS = [
