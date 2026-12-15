@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Circuit</title>
+<meta name="description" content="Apprendre à câbler un circuit domestique : tableau, disjoncteurs, interrupteurs, prises, points lumineux.">
+<meta name="theme-color" content="#C8102E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Circuit">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css?v=20261215061434">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" id="mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"></svg>
+    <span class="wordmark" id="wordmark"></span>
+  </div>
+  <div class="top-actions">
+    <button class="lang-btn" id="lang" type="button" aria-label="Langue"></button>
+    <button class="icon-btn" id="btn-home" type="button" aria-label="Accueil">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<div id="toast" class="toast" hidden></div>
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+
+<script src="./app.js?v=20261215061434"></script>
+</body>
+</html>
