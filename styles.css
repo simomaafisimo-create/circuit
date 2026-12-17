@@ -319,7 +319,7 @@ body { min-height: 100dvh; }
 /* ---------- divers ---------- */
 .toast {
   position: fixed;
-  z-index: 30; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom));
+  z-index: 30; left: 50%; bottom: calc(152px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   background: var(--ink); color: var(--cream);
   padding: 10px 16px; border-radius: 12px;
