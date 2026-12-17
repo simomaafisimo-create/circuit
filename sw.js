@@ -1,12 +1,12 @@
 /* Service worker : l'app entière est précachée, donc jouable hors ligne. */
-const VERSION = "20261217195609";
+const VERSION = "20261217195726";
 const CACHE = 'circuit-' + VERSION;
 
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?20261217195609',
-  './app.js?20261217195609',
+  './styles.css?20261217195726',
+  './app.js?20261217195726',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
