@@ -1,5 +1,5 @@
 /* Service worker : l'app entière est précachée, donc jouable hors ligne. */
-const VERSION = "20261217193534";
+const VERSION = "20261217193756";
 const CACHE = 'circuit-' + VERSION;
 
 const ASSETS = [
@@ -38,7 +38,7 @@ self.addEventListener('fetch', (event) => {
   if (req.mode === 'navigate') {
     /* réseau d'abord : une mise à jour arrive au premier rechargement */
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((cache) => cache.put('./index.html', copy));
@@ -50,7 +50,9 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((hit) => {
+    /* pas d'ignoreSearch : app.js est versionné, une vieille entrée ne doit
+       jamais répondre à la place du nouveau bundle */
+    caches.match(req).then((hit) => {
       if (hit) return hit;
       return fetch(req).then((res) => {
         if (res && res.ok && res.type === 'basic') {
