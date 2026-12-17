@@ -252,9 +252,10 @@ body { min-height: 100dvh; }
   display: flex; flex-direction: column; gap: 8px;
   background: linear-gradient(to top, var(--cream) 65%, #FBF3E400);
 }
-.bottombar-row { display: flex; gap: 6px; flex-wrap: nowrap; }
-/* cinq boutons sur 390 px : on serre plutôt que de laisser le dernier sortir */
-.bottombar-row .btn { padding: 10px 7px; font-size: 13px; min-width: 0; flex: 1 1 auto; white-space: nowrap; }
+.bottombar-row { display: flex; gap: 6px; flex-wrap: wrap; }
+/* sur un téléphone : les quatre commandes sur une ligne, Tester en pleine largeur */
+.bottombar-row .btn { padding: 10px 6px; font-size: 13px; min-width: 0; flex: 1 1 22%; white-space: nowrap; }
+.bottombar-row .btn--primary { flex: 1 1 100%; }
 .bottombar-row .btn { margin-top: 0; }
 .hint-line { font-size: 13.5px; color: var(--ink-2); margin: 0; text-align: center; }
 .hint-line strong { color: var(--ink); }
